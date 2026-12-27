@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh-Hant</string>
+    <key>CFBundleDisplayName</key>
+    <string>MiBuds MenuBar</string>
+    <key>CFBundleExecutable</key>
+    <string>MiBudsMenuBar</string>
+    <key>CFBundleIdentifier</key>
+    <string>org.opensource.mibuds-menubar</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>MiBudsMenuBar</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>Open Source (GNU GPL v3). Independent community project, not affiliated with Xiaomi. 100% offline.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>MiBuds MenuBar 需要使用本機藍牙直接與您的 Xiaomi / Redmi 耳機通訊（查詢電量、降噪、EQ、低延遲與手勢設定）。本 App 完全離線，不會傳送任何資料至網際網路。</string>
+</dict>
+</plist>
