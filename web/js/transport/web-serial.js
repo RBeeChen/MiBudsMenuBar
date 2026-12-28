@@ -29,16 +29,22 @@ const UUID_AUTH_POLICY = {
 
 export function detectWebSerialSupport() {
   const ua = navigator.userAgent || "";
-  const isWebKitOnly =
-    (/AppleWebKit/i.test(ua) && !/Chrome|Chromium|Edg|OPR|Brave/i.test(ua)) ||
-    /iPad|iPhone|iPod/i.test(ua);
-  const hasSerial = typeof navigator !== "undefined" && "serial" in navigator && typeof navigator.serial?.requestPort === "function";
-  const isSecure = typeof window !== "undefined" && (window.isSecureContext || location.hostname === "localhost");
+  const hasSerial =
+    typeof navigator !== "undefined" &&
+    "serial" in navigator &&
+    typeof navigator.serial?.requestPort === "function";
+  const hasBluetooth =
+    typeof navigator !== "undefined" &&
+    "bluetooth" in navigator &&
+    typeof navigator.bluetooth?.requestDevice === "function";
+  const isSecure =
+    typeof window !== "undefined" &&
+    (window.isSecureContext || location.hostname === "localhost");
   return {
     supported: hasSerial && isSecure,
     hasSerial,
+    hasBluetooth,
     isSecure,
-    isWebKitOnly,
     isAndroid: /Android/i.test(ua),
   };
 }
@@ -76,11 +82,20 @@ export class WebSerialBudsTransport {
 
   async connect(preferredService = "miui", authOverride = "auto") {
     const support = detectWebSerialSupport();
+    this._log(
+      `瀏覽器能力：serial=${support.hasSerial} bluetooth(BLE)=${support.hasBluetooth} secure=${support.isSecure}`
+    );
     if (!support.supported) {
+      if (!support.isSecure) {
+        throw new Error("目前並非安全連線環境（HTTPS / localhost），瀏覽器禁止使用藍牙 API。");
+      }
+      if (support.hasBluetooth) {
+        throw new Error(
+          "目前瀏覽器僅支援 Web Bluetooth（BLE GATT），未提供 Web Serial（經典藍牙 RFCOMM）。Xiaomi / Redmi 耳機控制協定目前需要 RFCOMM 連線。"
+        );
+      }
       throw new Error(
-        support.isWebKitOnly
-          ? "目前瀏覽器（WebKit / Safari / iOS）尚未支援透過藍牙控制耳機，請使用 Android 或電腦版 Chromium 瀏覽器，或先開啟離線展示模式。"
-          : "目前瀏覽器不支援 Web Serial API（藍牙 RFCOMM）。請確認使用 HTTPS 網址與最新版 Chrome / Edge。"
+        "目前瀏覽器未提供 Web Serial API（navigator.serial），無法直接建立經典藍牙 RFCOMM 連線。"
       );
     }
 

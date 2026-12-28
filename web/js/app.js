@@ -382,12 +382,17 @@ function renderThemeCard() {
 }
 
 function renderConnectView() {
-  const compatBanner = !support.supported
-    ? `<div class="banner warn span-full">
-        ${icon("warn")}
+  const liveSupport = detectWebSerialSupport();
+  const compatBanner = !liveSupport.supported
+    ? `<div class="banner info span-full">
+        ${icon("info")}
         <div>
-          <strong>${support.isWebKitOnly ? "偵測到 WebKit / Safari / iOS 瀏覽器" : "瀏覽器尚未支援 Web Serial（藍牙 RFCOMM）"}</strong>
-          目前 WebKit 引擎尚無法直接控制經典藍牙耳機。請改用 <b>Android 手機 Chrome</b> 或 <b>電腦版 Chrome / Edge</b>；若想先體驗介面與功能，可點擊下方「離線展示模式」。
+          <strong>${liveSupport.hasBluetooth ? "偵測到 BLE 瀏覽器（Web Bluetooth）" : "未預先偵測到 Web Serial API"}</strong>
+          ${
+            liveSupport.hasBluetooth
+              ? "目前瀏覽器有提供 <code>navigator.bluetooth</code>（BLE），但尚未提供 <code>navigator.serial</code>（經典藍牙 RFCOMM）。仍可點擊「連線耳機」測試，或使用離線展示模式。"
+              : "已解除瀏覽器限制，你仍可點擊「連線耳機」直接測試目前環境是否支援 <code>navigator.serial</code>，或開啟離線展示模式。"
+          }
         </div>
       </div>`
     : `<div class="banner info span-full">
@@ -438,7 +443,7 @@ function renderConnectView() {
         不依賴小米官方 App、不經過任何雲端伺服器。完整支援電量監控（左耳 / 右耳 / 充電盒）、降噪與通透切換、以及控制手勢編輯。
       </p>
       <div class="hero-actions">
-        <button type="button" class="btn btn-filled" data-action="connect" ${!support.supported ? "disabled" : ""}>
+        <button type="button" class="btn btn-filled" data-action="connect">
           ${icon("bluetooth", "icon-sm")}
           <span>連線耳機</span>
         </button>
