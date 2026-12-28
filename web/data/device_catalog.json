@@ -1,0 +1,3187 @@
+{
+  "schema": "mibuds-offline-catalog-v1",
+  "source_last_modify_time": 1788314349,
+  "products": [
+    {
+      "model": "miwear.headphone.l76g",
+      "name": "Redmi Buds 4 Pro",
+      "vid": "5A4D",
+      "pid": "EA0F",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "auto_fit": 0,
+            "tws_gear": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 1004,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 2001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2006,
+          "extra_data": {
+            "sound_effect": [
+              0,
+              6,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.l77g",
+      "name": "Redmi Buds 4",
+      "vid": "2717",
+      "pid": "5037",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "auto_fit": 0,
+            "tws_gear": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 1004,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3009,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.k75g",
+      "name": "Xiaomi Buds 3",
+      "vid": "2717",
+      "pid": "502B",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1004,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              2,
+              5
+            ]
+          }
+        },
+        {
+          "func_id": 1006,
+          "extra_data": {
+            "tws_gear": [
+              1,
+              0,
+              2,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.k73ag",
+      "name": "Xiaomi Buds 3T Pro",
+      "vid": "2717",
+      "pid": "502D",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1004,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "auto_fit": 0,
+            "tws_gear": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              2,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.l71g",
+      "name": "Xiaomi Buds 4 Pro",
+      "vid": "2717",
+      "pid": "503B",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1003,
+          "extra_data": {
+            "auto_fit": 0,
+            "tws_gear": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              2,
+              5
+            ]
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "2.5.6.4",
+              "effects": [
+                0,
+                6,
+                5,
+                1,
+                11,
+                12
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.k75sg",
+      "name": "Xiaomi Buds 3 Star Wars",
+      "vid": "2717",
+      "pid": "505A",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1004,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 1006,
+          "extra_data": {
+            "tws_gear": [
+              1,
+              0,
+              2,
+              4
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              2,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.m79arg",
+      "name": "Redmi Buds 4 Active",
+      "vid": "2717",
+      "pid": "505F",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 3011,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.n77g",
+      "name": "Redmi Buds 5",
+      "vid": "2717",
+      "pid": "5075",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "1.0.0.0",
+              "effects": [
+                0,
+                6,
+                5,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.n75g",
+      "name": "Xiaomi Buds 5",
+      "vid": "2717",
+      "pid": "5082",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "auto_fit": 1,
+            "tws_gear": [
+              0,
+              2
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2005,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3006,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6,
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "",
+              "effects": [
+                0,
+                1,
+                6,
+                13,
+                11,
+                10
+              ]
+            },
+            "ota_sound_effect": [
+              {
+                "app_version": "",
+                "fw_version": "3.0.7.6",
+                "effects": [
+                  14,
+                  1,
+                  6,
+                  13,
+                  11,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "func_id": 5003,
+          "extra_data": {
+            "icon_record_headphone": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              },
+              {
+                "color": 3
+              },
+              {
+                "color": 4
+              }
+            ],
+            "icon_record_box": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              },
+              {
+                "color": 3
+              },
+              {
+                "color": 4
+              }
+            ]
+          }
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "app_version": "",
+              "fw_version": "",
+              "scenes": [
+                2,
+                3
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.n76g",
+      "name": "Redmi Buds 5 Pro",
+      "vid": "2717",
+      "pid": "506D",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "1.0.0.0",
+              "effects": [
+                0,
+                6,
+                5,
+                1,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "app_version": "",
+              "fw_version": "",
+              "scenes": [
+                1,
+                2,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 3012,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3013,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "auto_fit": 0,
+            "tws_gear": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.n79g",
+      "name": "Redmi Buds 6 Active",
+      "vid": "2717",
+      "pid": "5089",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "1.0.0.0",
+              "effects": [
+                0,
+                6,
+                5,
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 5004,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.n79ag",
+      "name": "Redmi Buds 6 Lite",
+      "vid": "2717",
+      "pid": "508B",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              0
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0
+            ]
+          }
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "1.0.0.0",
+              "effects": [
+                0,
+                6,
+                5,
+                1,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.n74ag",
+      "name": "Xiaomi OpenWear Stereo",
+      "vid": "2717",
+      "pid": "5080",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "1.0.0.0",
+              "effects": [
+                0,
+                6,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 6001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2017,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.n79bg",
+      "name": "Redmi Buds 6 Play",
+      "vid": "2717",
+      "pid": "509B",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              1,
+              4,
+              5,
+              2,
+              3,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              9,
+              8
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "effects": [
+                0,
+                6,
+                5,
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 3011,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              1,
+              4,
+              5,
+              2,
+              3,
+              8
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              3,
+              2,
+              1,
+              4,
+              5,
+              8
+            ]
+          }
+        },
+        {
+          "func_id": 5004,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.o77g",
+      "name": "Redmi Buds 6",
+      "vid": "2717",
+      "pid": "50A0",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              1,
+              0,
+              2
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "",
+              "effects": [
+                0,
+                6,
+                5,
+                1
+              ]
+            },
+            "ota_sound_effect": [
+              {
+                "app_version": "",
+                "fw_version": "1.1.5.1",
+                "effects": [
+                  0,
+                  6,
+                  5,
+                  1,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6,
+              9
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.o71g",
+      "name": "Xiaomi Buds 5 Pro Wi-Fi",
+      "vid": "2717",
+      "pid": "50AC",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              6,
+              0,
+              9,
+              10
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "effects": [
+                14,
+                15,
+                13,
+                6,
+                1,
+                12,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "app_version": "",
+              "fw_version": "",
+              "scenes": [
+                3,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4011,
+          "extra_data": {
+            "click_action": [
+              11,
+              8
+            ]
+          }
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "auto_fit": 1,
+            "tws_gear": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2017,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 2018,
+          "extra_data": {
+            "app_version": "",
+            "fw_version": "5.3.0.0"
+          }
+        },
+        {
+          "func_id": 5003,
+          "extra_data": {
+            "icon_record_headphone": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              }
+            ],
+            "icon_record_box": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              }
+            ]
+          }
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.o71btg",
+      "name": "Xiaomi Buds 5 Pro",
+      "vid": "2717",
+      "pid": "50B4",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              6,
+              0,
+              9,
+              10
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5003,
+          "extra_data": {
+            "icon_record_headphone": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              }
+            ],
+            "icon_record_box": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              }
+            ]
+          }
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "effects": [
+                14,
+                15,
+                13,
+                6,
+                1,
+                12,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "app_version": "",
+              "fw_version": "",
+              "scenes": [
+                3,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4011,
+          "extra_data": {
+            "click_action": [
+              11,
+              8
+            ]
+          }
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "auto_fit": 1,
+            "tws_gear": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2017,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 2018,
+          "extra_data": {
+            "app_version": "",
+            "fw_version": "3.1.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.o76gl",
+      "name": "Redmi Buds 6 Pro",
+      "vid": "2717",
+      "pid": "509E",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1003,
+          "extra_data": {
+            "auto_fit": 1,
+            "anc_wear_type": 1,
+            "tws_gear": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "app_version": "",
+              "fw_version": "",
+              "scenes": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4011,
+          "extra_data": {
+            "click_action": [
+              11,
+              8
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "",
+              "effects": [
+                0,
+                5,
+                6,
+                1,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 3012,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.p76gl",
+      "name": "REDMI Buds 8 Pro",
+      "vid": "2717",
+      "pid": "50E5",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4011,
+          "extra_data": {
+            "click_action": [
+              11,
+              8
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              8,
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "app_version": "",
+              "fw_version": "",
+              "scenes": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "",
+              "effects": [
+                0,
+                5,
+                6,
+                1,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1009,
+          "extra_data": {
+            "mode": [
+              1,
+              2,
+              3,
+              0
+            ]
+          }
+        },
+        {
+          "func_id": 2020,
+          "extra_data": {
+            "mode": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.p79g",
+      "name": "REDMI Buds 8 Active",
+      "vid": "2717",
+      "pid": "50E2",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              8
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "1.0.0.0",
+              "effects": [
+                21,
+                5,
+                1,
+                6,
+                7,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 3007,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.o74g",
+      "name": "Xiaomi OpenWear Stereo Pro",
+      "vid": "2717",
+      "pid": "50D7",
+      "aliases": [],
+      "extra_info": {},
+      "func_list": [
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "app_version": "",
+              "fw_version": "",
+              "scenes": [
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5003,
+          "extra_data": {
+            "icon_record_headphone": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              },
+              {
+                "color": 3
+              }
+            ],
+            "icon_record_box": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              },
+              {
+                "color": 3
+              }
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              0,
+              8,
+              10
+            ],
+            "noise_ctrl": [
+              1,
+              3
+            ],
+            "awaken_voice": true
+          }
+        },
+        {
+          "func_id": 2019,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "app_version": "",
+              "fw_version": "",
+              "effects": [
+                21,
+                14,
+                15,
+                1,
+                6
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.p75g",
+      "name": "Xiaomi Buds 6",
+      "vid": "2717",
+      "pid": "50EB",
+      "aliases": [],
+      "extra_info": {
+        "headphone_type": 1
+      },
+      "func_list": [
+        {
+          "func_id": 1001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              2
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5003,
+          "extra_data": {
+            "icon_record_headphone": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              },
+              {
+                "color": 3
+              },
+              {
+                "color": 4
+              }
+            ],
+            "icon_record_box": [
+              {
+                "color": 1
+              },
+              {
+                "color": 2
+              },
+              {
+                "color": 3
+              },
+              {
+                "color": 4
+              }
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              8,
+              0,
+              6,
+              10,
+              9,
+              12
+            ],
+            "noise_ctrl": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 4004,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4005,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "func_id": 4011,
+          "extra_data": {
+            "click_action": [
+              8,
+              11,
+              13
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3006,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3015,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2009,
+          "extra_data": {
+            "sound_render": {
+              "scenes": [
+                2,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "effects": [
+                21,
+                14,
+                15,
+                13,
+                1,
+                6,
+                10
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.o70cg",
+      "name": "REDMI Headphones Neo",
+      "vid": "2717",
+      "pid": "50F0",
+      "aliases": [],
+      "extra_info": {
+        "headphone_type": 2
+      },
+      "func_list": [
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              1,
+              0,
+              2
+            ],
+            "auto_fit": 1,
+            "anc_wear_type": 3
+          }
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0
+            ]
+          }
+        },
+        {
+          "func_id": 4012,
+          "extra_data": {
+            "click_action": [
+              0,
+              4,
+              5,
+              1,
+              16
+            ]
+          }
+        },
+        {
+          "func_id": 4013,
+          "extra_data": {
+            "click_action": [
+              0,
+              4,
+              5,
+              1,
+              16
+            ]
+          }
+        },
+        {
+          "func_id": 4014,
+          "extra_data": {
+            "click_action": [
+              0,
+              13,
+              15,
+              16
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ],
+            "hasSecondaryPage": true
+          }
+        },
+        {
+          "func_id": 4018,
+          "extra_data": {
+            "click_action": [
+              0,
+              4,
+              5,
+              1,
+              16
+            ]
+          }
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "effects": [
+                21,
+                5,
+                6,
+                1,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3006,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.p79ag",
+      "name": "REDMI Buds 8 Lite",
+      "vid": "2717",
+      "pid": "50EF",
+      "aliases": [],
+      "extra_info": {
+        "headphone_type": 0
+      },
+      "func_list": [
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              0
+            ],
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0
+            ]
+          }
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "effects": [
+                21,
+                5,
+                1,
+                6,
+                7,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              8,
+              0,
+              6
+            ],
+            "noise_ctrl": [
+              1,
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "model": "miwear.headphone.p77g",
+      "name": "REDMI Buds 8",
+      "vid": "2717",
+      "pid": "50F3",
+      "aliases": [],
+      "extra_info": {
+        "headphone_type": 0
+      },
+      "func_list": [
+        {
+          "func_id": 5001,
+          "extra_data": {}
+        },
+        {
+          "func_id": 5002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 1002,
+          "extra_data": {
+            "tws_gear": [
+              1,
+              0,
+              2
+            ],
+            "auto_fit": 1,
+            "anc_wear_type": 2
+          }
+        },
+        {
+          "func_id": 1005,
+          "extra_data": {
+            "tws_gear": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "func_id": 3002,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3003,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3004,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3006,
+          "extra_data": {}
+        },
+        {
+          "func_id": 3008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2008,
+          "extra_data": {}
+        },
+        {
+          "func_id": 2016,
+          "extra_data": {
+            "sound_effect": {
+              "effects": [
+                21,
+                5,
+                1,
+                6,
+                7,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "func_id": 4001,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4002,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "func_id": 4003,
+          "extra_data": {
+            "click_action": [
+              8,
+              0,
+              6,
+              9
+            ],
+            "noise_ctrl": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "func_id": 4006,
+          "extra_data": {
+            "click_action": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              1,
+              9
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

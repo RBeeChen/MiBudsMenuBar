@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MiBuds">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M132 276v-24c0-68.48 55.52-124 124-124s124 55.52 124 124v24" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round"/>
+  <rect x="106" y="258" width="66" height="122" rx="33" fill="#fff"/>
+  <rect x="340" y="258" width="66" height="122" rx="33" fill="#fff"/>
+</svg>
