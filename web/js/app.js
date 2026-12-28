@@ -6,6 +6,7 @@
 import { DeviceCatalog } from "./catalog/catalog.js";
 import { emptyCapabilities, resolveCapabilities } from "./catalog/capabilities.js";
 import { WebSerialBudsTransport, detectWebSerialSupport } from "./transport/web-serial.js";
+import { WebBluetoothBudsTransport, detectWebBluetoothSupport } from "./transport/web-bluetooth.js";
 import { DEMO_PROFILES, DemoBudsTransport } from "./transport/demo-device.js";
 import { icon } from "./ui/icons.js";
 import { applyTheme } from "./ui/theme.js";
@@ -24,6 +25,7 @@ const catalog = new DeviceCatalog();
 
 const state = {
   theme: applyTheme(prefs.theme),
+  transportKind: prefs.transport, // "ble" | "serial"
   preferredService: prefs.service,
   authMode: prefs.authMode,
   demoProfileId: prefs.demoProfile,
@@ -160,8 +162,10 @@ function makeCallbacks() {
   };
 }
 
-async function connectLive() {
+async function connectLive(kind = state.transportKind) {
   try {
+    state.transportKind = kind;
+    savePref("transport", kind);
     state.mode = "live";
     state.identity = null;
     state.battery = null;
@@ -170,8 +174,13 @@ async function connectLive() {
     state.gestures = new Map();
     state.gestureError = null;
     state.capabilities = emptyCapabilities();
-    transport = new WebSerialBudsTransport(makeCallbacks());
-    await transport.connect(state.preferredService, state.authMode);
+    if (kind === "ble") {
+      transport = new WebBluetoothBudsTransport(makeCallbacks());
+      await transport.connect(state.preferredService);
+    } else {
+      transport = new WebSerialBudsTransport(makeCallbacks());
+      await transport.connect(state.preferredService, state.authMode);
+    }
   } catch (err) {
     state.mode = "idle";
     if (err?.name !== "NotFoundError") {
@@ -382,24 +391,13 @@ function renderThemeCard() {
 }
 
 function renderConnectView() {
-  const liveSupport = detectWebSerialSupport();
-  const compatBanner = !liveSupport.supported
-    ? `<div class="banner info span-full">
+  const bleSupport = detectWebBluetoothSupport();
+  const serialSupport = detectWebSerialSupport();
+  const compatBanner = `<div class="banner info span-full">
         ${icon("info")}
         <div>
-          <strong>${liveSupport.hasBluetooth ? "偵測到 BLE 瀏覽器（Web Bluetooth）" : "未預先偵測到 Web Serial API"}</strong>
-          ${
-            liveSupport.hasBluetooth
-              ? "目前瀏覽器有提供 <code>navigator.bluetooth</code>（BLE），但尚未提供 <code>navigator.serial</code>（經典藍牙 RFCOMM）。仍可點擊「連線耳機」測試，或使用離線展示模式。"
-              : "已解除瀏覽器限制，你仍可點擊「連線耳機」直接測試目前環境是否支援 <code>navigator.serial</code>，或開啟離線展示模式。"
-          }
-        </div>
-      </div>`
-    : `<div class="banner info span-full">
-        ${icon("info")}
-        <div>
-          <strong>使用前小提醒</strong>
-          請先在系統「藍牙設定」完成耳機配對與連線，再點擊「連線耳機」。支援 <b>HTTPS</b> 離線快取，點選瀏覽器「加到主畫面」即可當作 App 離線開啟。
+          <strong>藍牙連線模式（無須關閉任何瀏覽器安全設定）</strong>
+          已支援 <b>BLE GATT（FD2D / AF00）</b>（適用 Android Chrome、Windows/macOS Edge &amp; Chrome 與 iPhone BLE Browser），亦保留 <b>Web Serial（經典 SPP）</b>。偵測狀態：BLE=${bleSupport.supported ? "可用" : "無"} · Serial=${serialSupport.supported ? "可用" : "無"}。
         </div>
       </div>`;
 
@@ -443,9 +441,13 @@ function renderConnectView() {
         不依賴小米官方 App、不經過任何雲端伺服器。完整支援電量監控（左耳 / 右耳 / 充電盒）、降噪與通透切換、以及控制手勢編輯。
       </p>
       <div class="hero-actions">
-        <button type="button" class="btn btn-filled" data-action="connect">
+        <button type="button" class="btn btn-filled" data-action="connect-ble">
           ${icon("bluetooth", "icon-sm")}
-          <span>連線耳機</span>
+          <span>BLE 連線（推薦・FD2D / AF00）</span>
+        </button>
+        <button type="button" class="btn btn-outlined" data-action="connect-serial">
+          ${icon("bluetooth", "icon-sm")}
+          <span>Serial 連線（SPP）</span>
         </button>
         <button type="button" class="btn btn-tonal" data-action="start-demo">
           ${icon("play", "icon-sm")}
@@ -453,14 +455,15 @@ function renderConnectView() {
         </button>
       </div>
       <div class="service-row">
-        <label for="serviceSelect">藍牙服務：</label>
+        <label for="serviceSelect">優先服務：</label>
         <select id="serviceSelect" class="select-pill">
-          <option value="miui" ${state.preferredService === "miui" || state.preferredService === "auto" ? "selected" : ""}>MIUI FD2D（推薦，Command Auth）</option>
-          <option value="xiaoai" ${state.preferredService === "xiaoai" ? "selected" : ""}>XiaoAI（Raw Auth）</option>
-          <option value="spp" ${state.preferredService === "spp" ? "selected" : ""}>標準 SPP（Raw Auth）</option>
-          <option value="all" ${state.preferredService === "all" ? "selected" : ""}>顯示全部服務清單</option>
+          <option value="miui" ${state.preferredService === "miui" || state.preferredService === "auto" ? "selected" : ""}>MIUI FD2D（優先）</option>
+          <option value="af00" ${state.preferredService === "af00" ? "selected" : ""}>Xiaomi AF00（BLE MMA）</option>
+          <option value="xiaoai" ${state.preferredService === "xiaoai" ? "selected" : ""}>XiaoAI（Serial）</option>
+          <option value="spp" ${state.preferredService === "spp" ? "selected" : ""}>標準 SPP（Serial）</option>
+          <option value="all" ${state.preferredService === "all" ? "selected" : ""}>全部服務</option>
         </select>
-        <label for="authModeSelect">驗證方式：</label>
+        <label for="authModeSelect">Serial 驗證：</label>
         <select id="authModeSelect" class="select-pill">
           <option value="auto" ${state.authMode === "auto" ? "selected" : ""}>依服務自動選擇</option>
           <option value="command_auth" ${state.authMode === "command_auth" ? "selected" : ""}>手動 Command Auth (RCSP)</option>
@@ -551,7 +554,8 @@ function bindEvents() {
   document.querySelectorAll("[data-action]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const act = btn.getAttribute("data-action");
-      if (act === "connect") connectLive();
+      if (act === "connect-ble") connectLive("ble");
+      else if (act === "connect-serial" || act === "connect") connectLive("serial");
       else if (act === "start-demo") startDemo();
       else if (act === "disconnect") disconnect();
       else if (act === "refresh-battery") transport?.requestBatteryAndIdentity();

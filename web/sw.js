@@ -4,7 +4,7 @@
  * after being added to the home screen.
  */
 
-const CACHE_NAME = "mibuds-web-v4";
+const CACHE_NAME = "mibuds-web-v5";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -28,6 +28,7 @@ const PRECACHE_ASSETS = [
   "./js/catalog/catalog.js",
   "./js/catalog/capabilities.js",
   "./js/transport/web-serial.js",
+  "./js/transport/web-bluetooth.js",
   "./js/transport/demo-device.js",
   "./js/ui/icons.js",
   "./js/ui/theme.js",
