@@ -74,7 +74,7 @@ export class WebSerialBudsTransport {
     this.cb.onPhase?.(phase, message);
   }
 
-  async connect(preferredService = "auto") {
+  async connect(preferredService = "miui", authOverride = "auto") {
     const support = detectWebSerialSupport();
     if (!support.supported) {
       throw new Error(
@@ -114,6 +114,7 @@ export class WebSerialBudsTransport {
     const uuid = typeof info.bluetoothServiceClassId === "string"
       ? info.bluetoothServiceClassId.toLowerCase()
       : null;
+    this._log(`port.getInfo() = ${JSON.stringify(info)}`);
 
     if (!uuid || !(uuid in UUID_AUTH_POLICY)) {
       const msg = `找不到有效的藍牙控制服務 UUID（收到：${uuid ?? "無"}）。已中止連線。`;
@@ -124,8 +125,11 @@ export class WebSerialBudsTransport {
 
     this.port = port;
     this.serviceUuid = uuid;
-    this.authPolicy = UUID_AUTH_POLICY[uuid];
-    this._log(`已選定服務 UUID=${uuid} auth=${this.authPolicy}`);
+    this.authPolicy =
+      authOverride === "command_auth" || authOverride === "raw_auth"
+        ? authOverride
+        : UUID_AUTH_POLICY[uuid];
+    this._log(`已選定服務 UUID=${uuid} auth=${this.authPolicy}${authOverride !== "auto" ? " (手動指定)" : ""}`);
 
     try {
       this._setPhase("opening", "正在開啟藍牙 RFCOMM 通道…");

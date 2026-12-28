@@ -25,6 +25,7 @@ const catalog = new DeviceCatalog();
 const state = {
   theme: applyTheme(prefs.theme),
   preferredService: prefs.service,
+  authMode: prefs.authMode,
   demoProfileId: prefs.demoProfile,
   mode: "idle", // "idle" | "live" | "demo"
   phase: "disconnected",
@@ -170,7 +171,7 @@ async function connectLive() {
     state.gestureError = null;
     state.capabilities = emptyCapabilities();
     transport = new WebSerialBudsTransport(makeCallbacks());
-    await transport.connect(state.preferredService);
+    await transport.connect(state.preferredService, state.authMode);
   } catch (err) {
     state.mode = "idle";
     if (err?.name !== "NotFoundError") {
@@ -454,6 +455,12 @@ function renderConnectView() {
           <option value="spp" ${state.preferredService === "spp" ? "selected" : ""}>標準 SPP（Raw Auth）</option>
           <option value="all" ${state.preferredService === "all" ? "selected" : ""}>顯示全部服務清單</option>
         </select>
+        <label for="authModeSelect">驗證方式：</label>
+        <select id="authModeSelect" class="select-pill">
+          <option value="auto" ${state.authMode === "auto" ? "selected" : ""}>依服務自動選擇</option>
+          <option value="command_auth" ${state.authMode === "command_auth" ? "selected" : ""}>手動 Command Auth (RCSP)</option>
+          <option value="raw_auth" ${state.authMode === "raw_auth" ? "selected" : ""}>手動 Raw Auth (SPP)</option>
+        </select>
         <label for="demoSelect">展示機型：</label>
         <select id="demoSelect" class="select-pill">${demoOptions}</select>
       </div>
@@ -551,6 +558,11 @@ function bindEvents() {
   document.getElementById("serviceSelect")?.addEventListener("change", (e) => {
     state.preferredService = e.target.value;
     savePref("service", state.preferredService);
+  });
+
+  document.getElementById("authModeSelect")?.addEventListener("change", (e) => {
+    state.authMode = e.target.value;
+    savePref("authMode", state.authMode);
   });
 
   document.getElementById("demoSelect")?.addEventListener("change", (e) => {
