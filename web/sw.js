@@ -4,7 +4,7 @@
  * after being added to the home screen.
  */
 
-const CACHE_NAME = "mibuds-web-v1";
+const CACHE_NAME = "mibuds-web-v2";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",

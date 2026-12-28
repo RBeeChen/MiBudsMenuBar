@@ -89,15 +89,16 @@ export class WebSerialBudsTransport {
     this._batteryParser.reset();
 
     const orderedUuids =
-      preferredService === "miui"
-        ? [SERVICE_UUIDS.miui]
-        : preferredService === "xiaoai"
+      preferredService === "xiaoai"
         ? [SERVICE_UUIDS.xiaoai]
         : preferredService === "spp"
         ? [SERVICE_UUIDS.spp]
-        : [SERVICE_UUIDS.miui, SERVICE_UUIDS.xiaoai, SERVICE_UUIDS.spp];
+        : preferredService === "all"
+        ? [SERVICE_UUIDS.miui, SERVICE_UUIDS.xiaoai, SERVICE_UUIDS.spp]
+        : [SERVICE_UUIDS.miui]; // Default & "auto": strictly select MIUI FD2D first (matches APK order)
 
     this._setPhase("selecting", "請在瀏覽器視窗中選擇已配對的耳機…");
+    this._log(`請求藍牙服務：${orderedUuids.join(", ")}`);
     let port;
     try {
       port = await navigator.serial.requestPort({
@@ -115,8 +116,10 @@ export class WebSerialBudsTransport {
       : null;
 
     if (!uuid || !(uuid in UUID_AUTH_POLICY)) {
-      this._setPhase("failed", "找不到有效的藍牙控制服務 UUID（FD2D / XiaoAI / SPP）。已中止連線。");
-      throw new Error("未解析出已知的 RFCOMM 服務 UUID，無法建立安全驗證。");
+      const msg = `找不到有效的藍牙控制服務 UUID（收到：${uuid ?? "無"}）。已中止連線。`;
+      this._log(msg);
+      this._setPhase("failed", msg);
+      throw new Error(msg);
     }
 
     this.port = port;
@@ -165,10 +168,14 @@ export class WebSerialBudsTransport {
         this._authTimer = null;
         return;
       }
+      if (this._ticking) return;
+      this._ticking = true;
       try {
         await this._auth.tick();
       } catch (err) {
-        await this._fail(`耳機驗證失敗：${err.message}`);
+        await this._fail(`耳機驗證失敗（${this.authPolicy} / ${this.serviceUuid}）：${err.message}`);
+      } finally {
+        this._ticking = false;
       }
     }, 150);
   }
@@ -194,6 +201,8 @@ export class WebSerialBudsTransport {
 
   async _handleIncoming(chunk) {
     if (this.phase === "authenticating" && this._auth) {
+      // Log framing length only (never auth challenge or answer bytes).
+      this._log(`Auth RX len=${chunk.length} policy=${this.authPolicy}`);
       try {
         const trailing = await this._auth.feed(chunk);
         if (this._auth.authenticated) {
@@ -211,7 +220,7 @@ export class WebSerialBudsTransport {
           }
         }
       } catch (err) {
-        await this._fail(`耳機驗證失敗：${err.message}`);
+        await this._fail(`耳機驗證失敗（${this.authPolicy} / ${this.serviceUuid}）：${err.message}`);
       }
       return;
     }
@@ -304,6 +313,7 @@ export class WebSerialBudsTransport {
       clearInterval(this._authTimer);
       this._authTimer = null;
     }
+    this._ticking = false;
     this._auth?.abort();
     this._auth = null;
     this.authenticated = false;

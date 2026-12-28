@@ -14,11 +14,11 @@ export function loadPrefs() {
   try {
     return {
       theme: localStorage.getItem(KEYS.theme) || DEFAULT_THEME_ID,
-      service: localStorage.getItem(KEYS.service) || "auto",
+      service: localStorage.getItem(KEYS.service) || "miui",
       demoProfile: localStorage.getItem(KEYS.demoProfile) || "buds8lite",
     };
   } catch {
-    return { theme: DEFAULT_THEME_ID, service: "auto", demoProfile: "buds8lite" };
+    return { theme: DEFAULT_THEME_ID, service: "miui", demoProfile: "buds8lite" };
   }
 }
 

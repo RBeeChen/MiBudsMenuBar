@@ -397,12 +397,39 @@ function renderConnectView() {
         </div>
       </div>`;
 
+  const errorBanner =
+    state.phase === "failed" && state.statusMessage
+      ? `<div class="banner error span-full">
+          ${icon("warn")}
+          <div>
+            <strong>連線或驗證失敗</strong>
+            ${escapeHtml(state.statusMessage)}
+            <div style="margin-top:4px;font-size:0.78rem;opacity:0.9;">
+              提示：若剛剛用到 SPP/Raw Auth 逾時，請確認上方「藍牙服務」選擇 <b>MIUI FD2D（推薦）</b>，再重新連線；若清單中看不到耳機，才切換成 XiaoAI 或標準 SPP。
+            </div>
+          </div>
+        </div>`
+      : "";
+
   const demoOptions = DEMO_PROFILES.map(
     (p) => `<option value="${p.id}" ${p.id === state.demoProfileId ? "selected" : ""}>${escapeHtml(p.name)}</option>`
   ).join("");
 
+  const debugDetails = state.logs.length
+    ? `<section class="card span-full">
+        <details class="m3-details" ${state.phase === "failed" ? "open" : ""}>
+          <summary>
+            <span>本機偵錯日誌（${state.logs.length}）</span>
+            ${icon("chevronDown", "icon-sm")}
+          </summary>
+          <div id="logBox" class="log-box">${escapeHtml(state.logs.join("\n"))}</div>
+        </details>
+      </section>`
+    : "";
+
   return `
     ${compatBanner}
+    ${errorBanner}
     <section class="card card-hero span-full connect-hero">
       <div class="hero-circle">${icon("headphones")}</div>
       <h2 class="hero-title">直接在瀏覽器控制 Xiaomi / Redmi 耳機</h2>
@@ -422,16 +449,17 @@ function renderConnectView() {
       <div class="service-row">
         <label for="serviceSelect">藍牙服務：</label>
         <select id="serviceSelect" class="select-pill">
-          <option value="auto" ${state.preferredService === "auto" ? "selected" : ""}>自動（FD2D → XiaoAI → SPP）</option>
-          <option value="miui" ${state.preferredService === "miui" ? "selected" : ""}>MIUI FD2D（Command Auth）</option>
+          <option value="miui" ${state.preferredService === "miui" || state.preferredService === "auto" ? "selected" : ""}>MIUI FD2D（推薦，Command Auth）</option>
           <option value="xiaoai" ${state.preferredService === "xiaoai" ? "selected" : ""}>XiaoAI（Raw Auth）</option>
           <option value="spp" ${state.preferredService === "spp" ? "selected" : ""}>標準 SPP（Raw Auth）</option>
+          <option value="all" ${state.preferredService === "all" ? "selected" : ""}>顯示全部服務清單</option>
         </select>
         <label for="demoSelect">展示機型：</label>
         <select id="demoSelect" class="select-pill">${demoOptions}</select>
       </div>
     </section>
-    ${renderThemeCard()}`;
+    ${renderThemeCard()}
+    ${debugDetails}`;
 }
 
 function renderDeviceView() {
